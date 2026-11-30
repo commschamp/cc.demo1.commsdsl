@@ -45,7 +45,7 @@ option (DEMO1_BUILD_EXAMPLES "Build examples." ON)
 # COMMSDSL2WIRESHARK_EXTRA_ARGS - Extra arguments to pass to "commsdsl2wireshark"
 
 set (DEMO1_VERSION "3.0.8")
-set (DEMO1_MIN_COMMSDSL_VERSION "8.1.1")
+set (DEMO1_MIN_COMMSDSL_VERSION "8.2")
 
 if (("${CMAKE_VERSION}" VERSION_GREATER_EQUAL "3.30") AND
     (NOT DEFINED CMAKE_POLICY_DEFAULT_CMP0167))
@@ -104,7 +104,7 @@ if ("${DEMO1_LATEX_WIRESHARK_DIR}" STREQUAL "")
 endif ()
 
 if ("${DEMO1_TOOLS_QT_VER}" STREQUAL "")
-    set (DEMO1_TOOLS_QT_VER 5)
+    set (DEMO1_TOOLS_QT_VER 6)
 endif ()
 
 set (warn_as_error "--warn-as-err")
