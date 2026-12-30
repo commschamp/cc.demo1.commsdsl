@@ -48,9 +48,9 @@ public:
 
     using InputMsg =
         cc_demo1::Message<
-            comms::option::ReadIterator<const std::uint8_t*>,
-            comms::option::Handler<Session>,
-            comms::option::NameInterface
+            comms::option::app::ReadIterator<const std::uint8_t*>,
+            comms::option::app::Handler<Session>,
+            comms::option::app::NameInterface
         >;
 
     CC_DEMO1_ALIASES_FOR_SERVER_INPUT_MESSAGES_DEFAULT_OPTIONS(In,,InputMsg);
@@ -72,9 +72,9 @@ private:
 
     using OutputMsg =
         cc_demo1::Message<
-            comms::option::WriteIterator<std::back_insert_iterator<std::vector<std::uint8_t> > >,
-            comms::option::LengthInfoInterface,
-            comms::option::IdInfoInterface
+            comms::option::app::WriteIterator<std::back_insert_iterator<std::vector<std::uint8_t> > >,
+            comms::option::app::LengthInfoInterface,
+            comms::option::app::IdInfoInterface
         >;
 
     using AllInputMessages = cc_demo1::input::ServerInputMessages<InputMsg>;

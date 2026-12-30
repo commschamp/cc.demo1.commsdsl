@@ -1,8 +1,6 @@
 
 include(GNUInstallDirs)
 
-set (CMAKE_CXX_STANDARD 14)
-
 find_package(LibComms REQUIRED)
 
 find_package(Boost REQUIRED)
